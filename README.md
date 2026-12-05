@@ -26,6 +26,7 @@ This project analyzes the Rossmann Store Sales dataset using Python and statisti
 
 ### Project Files
 - `RM402E_Group_Project.ipynb` – Main project notebook.
+- https://github.com/slakhyari10-hub/RM402E-Group-Project.git
 
 ### Authors
 RM402E Group Project
